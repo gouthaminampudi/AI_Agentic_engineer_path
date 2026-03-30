@@ -1,0 +1,8 @@
+[project]
+name = "AI_Agentic_engineer_path"
+version = "0.1.0"
+description = "CLI AI assistant for engineers"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
